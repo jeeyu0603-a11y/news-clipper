@@ -1,32 +1,185 @@
 {
-  "crawled_at": "2026-12-15 00:23",
+  "crawled_at": "2026-12-15 17:30",
   "items": [
     {
-      "title": "주식 2억4000만원 날리고 빚 4400만원…39세 직장인 재기 해법은",
-      "url": "https://www.newsis.com/view/NISX20261214_0003907291",
-      "source": "www.newsis.com",
+      "title": "SNS 타고 퍼진 '가챠' 열풍... '이곳' 신용카드 결제액 66% 증가",
+      "url": "https://www.insight.co.kr/news/586271",
+      "source": "www.insight.co.kr",
       "date": "2026-12-15",
-      "description": "A씨는 주변의 투자 열풍에 뒤늦게 주식에 뛰어들었다가 약 2억4000만원의 손실을 봤다. 기존 자금뿐 아니라 어머니에게 받은 3000만원까지 잃었고, 은행 대출과 지인에게 빌린 돈 등 약 4400만원의 빚도 남았다. 월 소득은...",
-      "keyword": "열풍",
-      "score": 1
+      "description": "장난감가게가 성업하는 배경에는 MZ세대가 이끄는 가챠 열풍이 자리하고 있다. 최근에는 가챠뿐 아니라 '이치방쿠지(꽝 없는 100% 제비뽑기)'도 함께 인기를 끌고 있다. 가챠와 이치방쿠지 상품은 '먼작귀...",
+      "keyword": "MZ세대",
+      "score": 4
     },
     {
-      "title": "팬덤 마케팅으로 급성장한 K팝…음악 창작역량 키워야 제2 도약",
-      "url": "https://www.joongang.co.kr/article/25487479",
-      "source": "www.joongang.co.kr",
+      "title": "\"성과급 얼마 받길래\"...취준생들이 가장 가고 싶은 회사 1위",
+      "url": "https://www.fnnews.com/news/202612151230051642",
+      "source": "www.fnnews.com",
       "date": "2026-12-15",
-      "description": "굿즈 판매, 팬덤을 조직·관리하는 플랫폼 운영, 아티스트와 팬의 친밀감을 상품화하는 전략 등의 비즈니스... 아티스트와 팬의 소통, 라이브 방송, 굿즈 판매를 한곳에 결합한 K팝식 팬덤 플랫폼이 글로벌 팝스타에게도...",
-      "keyword": "팬덤",
-      "score": 1
+      "description": "지난해 취업준비생과 직장인들이 가장 입사하고 싶은 기업으로 꼽았던 CJ올리브영이 올해는 8위로 내려앉았다. 그 자리는 삼성전자가 차지했다. 반도체 업황 회복과 인공지능(AI) 산업 성장에 대한 기대가 커지면서...",
+      "keyword": "취준생",
+      "score": 4
+    },
+    {
+      "title": "\"올해 크리스마스엔 빨강·초록 대신 핑크\"... Z세대 취향 저격한 '핑크...",
+      "url": "https://www.insight.co.kr/news/586279",
+      "source": "www.insight.co.kr",
+      "date": "2026-12-15",
+      "description": "미국의 공예용품 유통업체 마이클스 역시 젊은 세대의 달라진 장식 취향을 포착했다. 마이클스가 여론조사기관 모닝컨설트에 의뢰해 미국 성인 2502명을 대상으로 실시한 '2026년 홀리데이' 보고서를 보면, Z세대와...",
+      "keyword": "Z세대",
+      "score": 3
     },
     {
       "title": "AI에 물으며 빚투하면서…“내 투자 능력 자신있다” 위태로운 Z세대",
-      "url": "https://www.joongang.co.kr/article/25487370",
+      "url": "https://www.joongang.co.kr/article/25487559",
       "source": "www.joongang.co.kr",
-      "date": "2026-12-14",
-      "description": "한국을 비롯한 전 세계 Z세대가 AI와 빚에 기대 투자에 나선다는 조사 결과가 나왔다. 금융지식이 부족한... 18~29세인 Z세대의 29%는 “내 집을 마련하고 싶지만 현실적으로 어렵다”고 답했다. 밀레니얼 세대(30~45세...",
+      "date": "2026-12-15",
+      "description": "한국을 비롯한 전 세계 Z세대가 AI와 빚에 기대 투자에 나선다는 조사 결과가 나왔다. 자신의 투자 능력은... 18~29세인 Z세대의 29%는 “내 집을 마련하고 싶지만 현실적으로 어렵다”고 답했다. 밀레니얼 세대(30~45세...",
       "keyword": "Z세대",
       "score": 3
+    },
+    {
+      "title": "숏폼 타고 ‘퀀텀 점프’, 코르티스 K팝 ‘게임 체인저’로",
+      "url": "https://sports.donga.com/ent/article/all/20261215/135194455/1",
+      "source": "sports.donga.com",
+      "date": "2026-12-15",
+      "description": "한국 틱톡 ‘톱 트렌드’에는 코르티스 특유의 자유로운 감성을 일컫는 신조어 ‘영크크’가 이름을 올리며 잘파 세대의 문화 코드까지 주도한 인상이다. 이러한 폭발력은 틱톡 안에서의 인기를 넘어 팀 전체의 브랜드...",
+      "keyword": "잘파세대",
+      "score": 3
+    },
+    {
+      "title": "美서 5000만뷰 터졌다…CJ제일제당 ‘비비고 김’ 완판 흥행",
+      "url": "https://www.edaily.co.kr/News/Read?newsId=02489526645678848&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+      "source": "www.edaily.co.kr",
+      "date": "2026-12-15",
+      "description": "CJ제일제당(097950)은 지난달 4일부터 미국에서 진행 중인 비비고 김 디지털 캠페인의 누적 조회수(틱톡... 미국 현지 헬스앤웰니스(Health&Wellness) 트렌드에 맞춰 김 특유의 바삭한 식감을 각인시켜 일상 간식으로 자리...",
+      "keyword": "틱톡 트렌드",
+      "score": 2
+    },
+    {
+      "title": "숏뜨, 틱톡 파트너 어워즈 골드 수상…한국 에이전시 최초",
+      "url": "https://www.kmib.co.kr/article/20261215500230",
+      "source": "www.kmib.co.kr",
+      "date": "2026-12-15",
+      "description": "관련 영상은 ‘#YOUCANDOBULDAK’ 해시태그를 활용해 캠페인 확산을 이끌었다. 숏뜨는 틱톡과 유튜브 등 주요 플랫폼의 공식 파트너사로, 뷰티·패션·라이프스타일·코미디 분야 전속 크리에이터 90여명과 26개국 현지...",
+      "keyword": "틱톡 해시태그",
+      "score": 1
+    },
+    {
+      "title": "강남은 피부과, 한남은 옷가게, 북촌은 카페…서울 핫플 7곳 매출 뜯어보...",
+      "url": "https://view.asiae.co.kr/article/2026121516172736620",
+      "source": "view.asiae.co.kr",
+      "date": "2026-12-15",
+      "description": "저층에는 대형 패션 매장과 해외 외식 브랜드가 들어서 행인 발길을 끌고, 코로나19 유행 당시 비어 있던 위층에는 피부과와 성형외과가 잇따라 들어선 결과다. 외국인 의료 관광 수요도 상권 매출을 뒷받침했다는...",
+      "keyword": "유행",
+      "score": 1
+    },
+    {
+      "title": "챠미키티 덕후 위한 한정판... 유한킴벌리, 선크림부터 세럼까지 화장품...",
+      "url": "https://www.insight.co.kr/news/586157",
+      "source": "www.insight.co.kr",
+      "date": "2026-12-15",
+      "description": "유한킴벌리가 산리오의 인기 캐릭터 '챠미키티'를 화장품에 담았다. 스킨케어·선케어 제품 4종에 챠미키티 디자인을 적용하고 헤어 액세서리와 꾸미기 스티커 등 한정판 굿즈도 마련했다.15일 유한킴벌리의 스킨케어...",
+      "keyword": "덕후",
+      "score": 1
+    },
+    {
+      "title": "與일각, 대학생 '시국선언'에 \"경위 의심\"·\"복붙 형식\"(종합)",
+      "url": "https://www.yna.co.kr/view/AKR20261215069051001?input=1195m",
+      "source": "www.yna.co.kr",
+      "date": "2026-12-15",
+      "description": "그러면서도 일부 극우 성향 단체가 고등학생에게 공동 입장문 작성을 제안했다는 보도를 언급하며 \"허위 사실과 극단적 주장으로 건강한 공론장을 훼손하는 행위는 용납될 수 없다\"고 지적했다. 봉건우 상근부대변인도...",
+      "keyword": "고등학생",
+      "score": 1
+    },
+    {
+      "title": "[기자수첩]올리브영-무신사, 'K뷰티' 진짜 경쟁 상대는 밖에 있다",
+      "url": "https://www.edaily.co.kr/News/Read?newsId=03535846645678848&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+      "source": "www.edaily.co.kr",
+      "date": "2026-12-15",
+      "description": "국내 H&B(헬스앤뷰티) 시장을 평정한 올리브영의 아성에 패션 플랫폼 공룡 무신사가 뷰티 카테고리를... 서울 마포구 홍대 앞 거리에 무신사 뷰티, 올리브영 매장이 나란히 들어서 있다. (사진=연합뉴스) 두 기업의 격돌에...",
+      "keyword": "올리브영",
+      "score": 1
+    },
+    {
+      "title": "CJ올리브영 \"글로벌몰 월간 이용자 900만명 돌파\"",
+      "url": "https://www.fnnews.com/news/202612151423120134",
+      "source": "www.fnnews.com",
+      "date": "2026-12-15",
+      "description": "CJ올리브영의 K뷰티 역직구 플랫폼 '올리브영 글로벌몰'의 회원 수가 지난달 기준 600만명에 가까워졌다. 15일 업계에 따르면 올리브영 글로벌몰의 웹과 앱 기준 월간 활성 이용자 수(MAU)는 900만명을 넘었다. 글로벌...",
+      "keyword": "올리브영",
+      "score": 1
+    },
+    {
+      "title": "삼성전자보다 올리브영이 낫다고?…1년 만에 확 뒤집혔다",
+      "url": "https://www.hankyung.com/article/202612151032g",
+      "source": "www.hankyung.com",
+      "date": "2026-12-15",
+      "description": "지난해 1위였던 CJ올리브영(3%)은 8위로 밀려났다. 삼성전자·SK하이닉스는 미래 성장 가능성에 대한 기대감도 컸다. 올해 새롭게 추가된 'AI 시대에 가장 크게 성장할 것 같은 기업'을 묻는 문항에서 삼성전자는 전체...",
+      "keyword": "올리브영",
+      "score": 1
+    },
+    {
+      "title": "무신사 엠프티 \"아시아 디자이너 브랜드 거래액 33%↑\"",
+      "url": "https://www.fnnews.com/news/202612151439279886",
+      "source": "www.fnnews.com",
+      "date": "2026-12-15",
+      "description": "무신사가 운영하는 패션 편집숍 무신사 엠프티에서 올 들어 지난달까지 아시아 디자이너 브랜드 거래액이 지난해 같은 기간보다 33% 늘었다. 15일 업계에 따르면 무신사 엠프티에서 같은 기간 중국 디자이너 브랜드...",
+      "keyword": "무신사",
+      "score": 1
+    },
+    {
+      "title": "[르포] 무신사 패션 아이템, 도쿄서 보고 그 자리에서 결제한다…일본 ...",
+      "url": "https://biz.heraldcorp.com/article/10969991?ref=naver",
+      "source": "biz.heraldcorp.com",
+      "date": "2026-12-15",
+      "description": "무신사 글로벌 스토어 일본 검색어 순위에선 후드티를 뜻하는 ‘파카(パーカー)’가 2위, 후드집업을 뜻하는 ‘집업 파카(ジップパーカー)’가 5위에 올랐다. 판매 상위 10개 상품 중 6개가 후드집업이었다. 브랜드 2위...",
+      "keyword": "검색어",
+      "score": 1
+    },
+    {
+      "title": "18회 완판 '돈명태' 1.5배 커졌다…조폐公, '더 큰 돈명태' 출시",
+      "url": "https://www.fnnews.com/news/202612151040347924",
+      "source": "www.fnnews.com",
+      "date": "2026-12-15",
+      "description": "누적 판매 8만개, 18차례 연속 완판 기록을 세운 한국조폐공사의 인기 화폐굿즈 '돈명태'가 더 큰 사이즈로 돌아왔다. 한국조폐공사는 화폐 부산물 업사이클링 브랜드 '머니메이드(moneymade)'의 신제품 '더 큰 돈명태'를...",
+      "keyword": "완판",
+      "score": 1
+    },
+    {
+      "title": "디즈니플러스, 틱톡과 협력해 숏폼 콘텐츠 선봬",
+      "url": "https://zdnet.co.kr/view/?no=20261215101317",
+      "source": "zdnet.co.kr",
+      "date": "2026-12-15",
+      "description": "디즈니와 틱톡이 콘텐츠 협력을 통해 디즈니플러스 숏폼 서비스 강화에 나선다. 로이터는 14일(현지시간) 월트디즈니와 틱톡이 주 후반 디즈니플러스에 숏폼 콘텐츠를 선보인다고 보도했다. 선정된 틱톡 크리에이터...",
+      "keyword": "틱톡",
+      "score": 1
+    },
+    {
+      "title": "금융위기 때보다 긴 구직 터널…30대 실업자 5명 중 1명 '반년째 구직중...",
+      "url": "https://www.newsis.com/view/NISX20261215_0003909818",
+      "source": "www.newsis.com",
+      "date": "2026-12-15",
+      "description": "20대와 40대 실업자의 올해 1~10월 평균 구직기간도 각각 3.35개월, 3.69개월로 2000년 이후 같은 기간 기준 가장 길었다. 40대는 실업자 수가 월평균 11만130명으로 1년 전보다 11.6% 줄었지만, 평균 구직기간은 3....",
+      "keyword": "20대",
+      "score": 1
+    },
+    {
+      "title": "'65세 정년' 20대도 67% 찬성…퇴직 늦어지는 해, 신입은 얼마나 뽑을까",
+      "url": "http://www.dailypop.kr/news/articleView.html?idxno=105800",
+      "source": "www.dailypop.kr",
+      "date": "2026-12-15",
+      "description": "연령별 찬성률은 40대가 76%로 가장 높았으며 30대는 72%, 18~29세는 67%였다. 정부 일자리 정책의 우선순위를 묻는 질문에는 73%가 청년 고용을, 18%가 정년 연장을 꼽았다. 18~29세에서는 청년 고용을 우선해야 한다는...",
+      "keyword": "30대",
+      "score": 1
+    },
+    {
+      "title": "농식품부, 2030년 미주 K푸드 수출 40억달러 목표…5대분야 육성",
+      "url": "https://www.yna.co.kr/view/AKR20261215124400030?input=1195m",
+      "source": "www.yna.co.kr",
+      "date": "2026-12-15",
+      "description": "송미령 장관, 뉴욕서 'K-푸드 수출기획단' 회의 주재 전략 품목 육성·현지 유통망·물류 인프라 강화 추진 농림축산식품부가 2030년까지 미국을 포함한 미주 지역의 K-푸드 수출액을 40억달러(약 5조3천590억원)로 늘리기...",
+      "keyword": "K-푸드",
+      "score": 1
     },
     {
       "title": "온라인 쇼핑 주의보…Z세대는 AI 허위 광고, 고령층은 피싱 이메일",
@@ -47,15 +200,6 @@
       "score": 3
     },
     {
-      "title": "[Why] 유니클로 이어 올리브영까지… 무신사는 왜 ‘1위’만 저격하나",
-      "url": "https://biz.chosun.com/distribution/channel/2026/12/14/6K2YOZAKGVFP3GVPL4PSLNHLSA/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-      "source": "biz.chosun.com",
-      "date": "2026-12-14",
-      "description": "14일 올리브영 고객을 겨냥한 ‘지금 무신사 뷰티로 갈아타영’ 프로모션을 시작했다. 무신사 앱에서 올리브영 멤버십 등급을 인증하면 등급과 관계없이 최대 5만1000원 상당의 ‘환승 쿠폰팩’을 주고, 선착순으로...",
-      "keyword": "올리브영",
-      "score": 3
-    },
-    {
       "title": "[겜덕연구소] 당신이 하드코어 게임덕후라면! 스타비즈 출판사를 꼭 알...",
       "url": "https://game.donga.com/125578/",
       "source": "game.donga.com",
@@ -65,12 +209,21 @@
       "score": 2
     },
     {
-      "title": "“갈아타영, 9시간 기다렸어요”...올영 정조준한 무신사, K뷰티 경쟁 격...",
-      "url": "https://www.edaily.co.kr/News/Read?newsId=03017606645678520&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-      "source": "www.edaily.co.kr",
+      "title": "\"유쾌한 패러디인가, 도 넘은 저격인가\"…무신사 '갈아타영' 마케팅 두...",
+      "url": "https://www.fnnews.com/news/202612141729586836",
+      "source": "www.fnnews.com",
       "date": "2026-12-14",
-      "description": "글로벌 K뷰티 열풍을 타고 국내 뷰티 유통시장이 새로운 경쟁 국면에 접어들었다. 사실상 올리브영의 독무대였던 시장에 무신사 뷰티 등 후발주자들이 공격적으로 뛰어들면서다. 유통 주도권을 둘러싼 신경전이...",
-      "keyword": "열풍",
+      "description": "무신사가 올리브영 회원을 직접 겨냥한 대규모 환승 프로모션을 시작하자 첫날부터 새벽 '오픈런'이 벌어진 반면, 올리브영은 불필요한 확전을 피하겠다며 맞대응을 자제하는 신중한 행보를 보이고 있다. 14일...",
+      "keyword": "오픈런",
+      "score": 2
+    },
+    {
+      "title": "무신사 가려고 올영 쇼핑백 챙겼다…15만원 혜택에 '오픈런' [박수림의...",
+      "url": "https://www.hankyung.com/article/202612148100g",
+      "source": "www.hankyung.com",
+      "date": "2026-12-14",
+      "description": "14일 오전 10시께 서울 마포구 무신사 뷰티 홍대점 앞. 올리브영 리유저블백을 든 소비자들이 매장 외벽을 빙 둘러쌀 정도로 길게 늘어섰다. 올리브영 쇼핑백을 가져오면 15만원 상당의 화장품을 증정하는 프로모션에 몰린...",
+      "keyword": "오픈런",
       "score": 2
     },
     {
@@ -101,60 +254,6 @@
       "score": 2
     },
     {
-      "title": "구독자보다 '구매전환율' 숏폼 마케팅 판도 바뀐다",
-      "url": "https://www.mt.co.kr/tech/2026/12/14/2026121319390941609",
-      "source": "www.mt.co.kr",
-      "date": "2026-12-14",
-      "description": "미래에셋증권에 따르면 유튜브 국내 쇼핑거래액은 2024년 1000억원에서 2025년 5000억원으로 증가했고 올해는 1조4000억원에 달할 전망이다. 지난해 글로벌 거래액 643억달러(약 90조원)를 기록한 틱톡의 '틱톡샵'도 내년...",
-      "keyword": "거래액 증가",
-      "score": 2
-    },
-    {
-      "title": "카페24 PRO, SNS 운영 기능 고도화…콘텐츠 기획·운영 계획 제안",
-      "url": "https://magazine.hankyung.com/business/article/202612148736b",
-      "source": "magazine.hankyung.com",
-      "date": "2026-12-14",
-      "description": "카페24 PRO SNS 운영 서비스는 운영자가 인스타그램·페이스북·유튜브·틱톡·스레드 등 쇼핑몰과 연동된 SNS 채널을 한곳에서 관리할 수 있도록 돕는 통합 운영 서비스다. 판매 상품을 활용한 이미지와 게시글 제작...",
-      "keyword": "틱톡",
-      "score": 2
-    },
-    {
-      "title": "외국인 인플루언서가 알린 K농촌 매력…SNS 노출 540만회",
-      "url": "https://www.mt.co.kr/economy/2026/12/14/2026121410405524190",
-      "source": "www.mt.co.kr",
-      "date": "2026-12-14",
-      "description": "한국의 전통, 음식, 삶의 방식 등을 직접 체험하고 이를 인스타그램이나 틱톡, 유튜브 다양한 채널을 통해 알린다. 올해 서포터즈는 지원자 125명 가운데 서류·면접 심사를 거쳐 선발된 16개국 출신 재한 외국인...",
-      "keyword": "틱톡",
-      "score": 2
-    },
-    {
-      "title": "[현장] \"CJ올리브영에서 무신사로 환승\"…밤샘 대기까지 등장한 뷰티 경...",
-      "url": "https://www.newsis.com/view/NISX20261214_0003907649",
-      "source": "www.newsis.com",
-      "date": "2026-12-14",
-      "description": "해당 중국인은 틱톡과 샤오홍슈의 팔로워가 높은 인물로 지속 라이브를 진행하며 중국인들에게 현장 분위기를 전달하기도 했다. 방문객은 여성뿐 아니라 남성들도 상당수 눈에 띄었다. 매장별 선착순 100명에게 제공되는...",
-      "keyword": "틱톡",
-      "score": 2
-    },
-    {
-      "title": "[사설] 정년연장 논의서 청년층 배려 방안 더 고민해야",
-      "url": "https://www.fnnews.com/news/202612141915275173",
-      "source": "www.fnnews.com",
-      "date": "2026-12-14",
-      "description": "지지 정당과 연령을 가리지 않고 찬성이 우세했고, 20대(67%)와 30대(72%)에서도 찬성이 높았다. 문제는 총론이 아니라 각론이다. 도입 방식과 시기, 시행에 따른 파급효과를 자세히 들여다보면 이해관계자 간 견해차가 매우...",
-      "keyword": "20대",
-      "score": 2
-    },
-    {
-      "title": "휴럼, 다이소에 ‘하루한알 파이토 샐러드 츄어블’ 3종 출시… 제품개...",
-      "url": "https://www.edaily.co.kr/News/Read?newsId=01498966645678520&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-      "source": "www.edaily.co.kr",
-      "date": "2026-12-14",
-      "description": "휴럼 관계자는 “최근 건강식품 시장에서는 원료뿐 아니라 섭취 편의성, 가격, 구매 접근성 등 다양한 요소가 제품 선택 기준이 되고 있다”며 “제품 개발 및 제조 역량을 바탕으로 소비 트렌드와 유통 채널 특성에 맞는...",
-      "keyword": "소비 트렌드",
-      "score": 2
-    },
-    {
       "title": "SNS로 연애 공개는 익숙한데... 이별 후 게시물 정리 방법 고민하는 Z세...",
       "url": "https://www.insight.co.kr/news/586065",
       "source": "www.insight.co.kr",
@@ -182,75 +281,12 @@
       "score": 1
     },
     {
-      "title": "“열차 오는데 뛰어들었다” 독일서 시민 구한 20대, 한국인이었다…현...",
-      "url": "https://biz.heraldcorp.com/article/10969267?ref=naver",
-      "source": "biz.heraldcorp.com",
-      "date": "2026-12-14",
-      "description": "최씨의 선행은 최근 도쿄의 전철역에서 중국인 유학생이 승강장에 서 있던 여대생을 선로로 밀어 살해한 사건과 대비되면서 베를린 교민 사회에서도 화제가 되고 있는 것으로 알려졌다.",
-      "keyword": "화제",
-      "score": 1
-    },
-    {
-      "title": "\"외국선 상상도 못할 일…한국은 이런 나라\" SNS 난리난 이유",
-      "url": "https://view.asiae.co.kr/article/2026121420281242320",
-      "source": "view.asiae.co.kr",
-      "date": "2026-12-14",
-      "description": "전남 순천의 한 무인 옷가게에서 포착된 이 장면이 사회관계망서비스(SNS)를 통해 확산하며 화제다. 여기에 각종 분실물을 되찾은 외국인 관광객들의 미담까지 더해지면서 한국 사회의 일상적인 신뢰와 정직이 다시금...",
-      "keyword": "화제",
-      "score": 1
-    },
-    {
       "title": "[2026 강원창조경제혁신센터 투자기업 스타트업 CEO] 팬덤의 행동을 데이...",
       "url": "https://magazine.hankyung.com/job-joy/article/202612147023d",
       "source": "magazine.hankyung.com",
       "date": "2026-12-14",
       "description": "방 꾸미기, 덕질 다이어리, 공연 기록처럼 매일 쓰는 기능으로 팬을 모으고, 공식 계약 아티스트의... 마이룸의 가구마다 공연 착샷 옷장, 티켓북과 원정 지도, 덕질 다이어리 같은 기능을 붙여 공연이 없는 날에도 팬이...",
       "keyword": "덕질",
-      "score": 1
-    },
-    {
-      "title": "“86운동권 맞선 민주화운동”… 野, 민심 이반 청년층 밀착",
-      "url": "https://www.kmib.co.kr/article/20261214501904",
-      "source": "www.kmib.co.kr",
-      "date": "2026-12-14",
-      "description": "장동혁 대표는 대구·경북(TK) 지역 대학생 등이 예고한 서울 여의도 국회까지의 도보 상경 투쟁에 수시로 동참하겠다는 입장이다. 정점식 원내대표도 의총 후 “조 대법원장 탄핵 반대 대국민 서명운동에 돌입하겠다”고...",
-      "keyword": "대학생",
-      "score": 1
-    },
-    {
-      "title": "[포토] 무신사로 갈아타영",
-      "url": "https://www.kmib.co.kr/article/20261214501883",
-      "source": "www.kmib.co.kr",
-      "date": "2026-12-14",
-      "description": "서울 마포구 무신사 뷰티 홍대점에서 14일 고객들이 올리브영 리유저블백을 반납하고 있다. 무신사 뷰티 홍대·성수점에서는 20일까지 매장별로 하루 100명씩 올리브영 리유저블백을 가져온 고객에게 이를 15만원...",
-      "keyword": "올리브영",
-      "score": 1
-    },
-    {
-      "title": "오프라인 뷰티 시장 놓고 정면충돌…무신사·올리브영 갈등 격화",
-      "url": "https://www.yna.co.kr/view/AKR20261214115100030?input=1195m",
-      "source": "www.yna.co.kr",
-      "date": "2026-12-14",
-      "description": "올리브영 고객 겨냥 '환승' 쿠폰에 반나절 새 1만6천명 몰려 올리브영, 입점 방해 의혹 반박…홍대 매장 색깔 놓고도 공방 패션 플랫폼 무신사가 오프라인 뷰티 사업을 확대하면서 시장을 주도해 온 CJ올리브영과의...",
-      "keyword": "올리브영",
-      "score": 1
-    },
-    {
-      "title": "스크럽 대디, '스크린 대디 포켓몬 에디션' 2500팩 판매 완료…무신사 ...",
-      "url": "https://www.hankyung.com/article/202612114532O",
-      "source": "www.hankyung.com",
-      "date": "2026-12-14",
-      "description": "청소용품 브랜드 스크럽 대디(Scrub Daddy)는 무신사 드롭을 통해 선보인 ‘스크린 대디 포켓몬 에디션’ 준비 물량 2500팩이 출시 당일 완판됐다고 14일 밝혔다. 스크럽 대디에 따르면 지난 9일 오전 11시 단독 출시된 해당...",
-      "keyword": "완판",
-      "score": 1
-    },
-    {
-      "title": "[기자수첩]틱톡샵 국내 상륙...'발견형 소비'가 '불만형 소비' 되지 않으...",
-      "url": "https://view.asiae.co.kr/article/2026121315143598511",
-      "source": "view.asiae.co.kr",
-      "date": "2026-12-14",
-      "description": "앱에서는 주문 취소를 막고 제 돈을 부당하게 묶어두고 있네요.\" 지난 9일 브라질의 한 소비자가 현지 소비자 불만 접수 사이트에 올린 틱톡샵 관련 글이다. 지난달 22일 틱톡샵에서 주문한 상품이 당초 배송 예정일보다...",
-      "keyword": "틱톡",
       "score": 1
     },
     {
@@ -294,36 +330,18 @@
       "url": "https://www.mk.co.kr/article/12232838",
       "source": "www.mk.co.kr",
       "date": "2026-12-13",
-      "description": "한편 디저트 검색량 집계 사이트 ‘디저트레이더’에 따르면 12일 기준 최근 30일간 머랭롤 검색량은 27만3980회로 집계됐다. 과일 찹쌀떡(78만1070회)에 이어 조사 대상 디저트 21종 가운데 두 번째로 많았다.",
-      "keyword": "검색량",
+      "description": "CU의 전년 대비 디저트 매출 증가율은 2024년 25.1%에서 지난해 62.3%로 확대됐다. 올해 1~11월에도 전년 동기 대비 43.2% 늘어나며 높은 성장세를 이어가고 있다. 한편 디저트 검색량 집계 사이트 ‘디저트레이더’에...",
+      "keyword": "검색량 증가",
       "score": 2
     },
     {
-      "title": "하하 \"MZ들 때문에 빵집 못 가\"… '영포티 금지 목록'에 발끈",
-      "url": "https://www.mt.co.kr/entertainment/2026/12/13/2026121321424542188",
-      "source": "www.mt.co.kr",
-      "date": "2026-12-13",
-      "description": "하하는 \"그리고 MZ들 때문에 이런 빵집을 공식적으로 못 간다\"며 온라인에서 화제가 된 영포티 금지 목록에... 하하는 분노에 찬 목소리로 MZ들을 향해 \"아주 그냥 나이만 먹어 봐\"라고 소리쳐 웃음을 더했다.",
-      "keyword": "MZ",
-      "score": 1
-    },
-    {
-      "title": "“수면 마취 없는 K리프팅에 줄 섰다”…뉴욕 피부과 트렌드 바꾼 한국...",
-      "url": "https://www.sedaily.com/article/20125944?ref=naver",
-      "source": "www.sedaily.com",
-      "date": "2026-12-13",
-      "description": "손 원장은 “미국 주류 기업인 사이노슈어와 결합하면서 위상이 더 높아졌다”며 “K뷰티가 뜨는 타이밍도 잘 탔다”고 했다. 이는 토머 CEO가 짚은 시장 변화와도 맞닿아 있다. 그는 “이 시장의 가장 중요한 변화 중...",
-      "keyword": "뜨는",
-      "score": 1
-    },
-    {
-      "title": "5천원 다이소부터 200만원대 명품까지…가격대 가리지 않는 경량 패딩 ...",
-      "url": "https://www.mk.co.kr/article/12233213",
-      "source": "www.mk.co.kr",
-      "date": "2026-12-13",
-      "description": "빠르게 완판돼 추가 생산에 들어갔다. LF의 캐주얼 브랜드 헤지스의 경우 올해 가을·겨울(FW) 시즌 새롭게... LF의 남성복 브랜드 일꼬르소가 선보인 ‘화이트 구스 시어 경량 다운 재킷’ 역시 완판을 앞두고 있다....",
-      "keyword": "완판",
-      "score": 1
+      "title": "“오늘도 ‘퇴사’하러 갑니다”…옷 훌훌 벗은 MZ들 푹 빠진 이곳",
+      "url": "https://www.joongang.co.kr/article/25486929",
+      "source": "www.joongang.co.kr",
+      "date": "2026-12-12",
+      "description": "목욕마켓을 진행한 로얄앤코 박소영 본부장은 “두 차례의 행사 모두 오픈런이 펼쳐졌고 준비된 굿즈들이 조기 품절 되는 등 높은 관심을 보였다”며 “특히 현장을 찾은 관람객들이 단순히 물건을 구매하는 데 그치지...",
+      "keyword": "오픈런",
+      "score": 3
     },
     {
       "title": "“AI에 그 질문 왜 했어요?” 취준생 떨게한 대기업 ‘AI 면접관’",
@@ -332,33 +350,6 @@
       "date": "2026-12-12",
       "description": "kr/article/25469940 “내년 합격컷 의대 넘을 것”…삼전닉스 계약학과 선배들 꿀팁 https://www.joongang.co.kr/article/25466339 “1:1 소개팅? 면접 같아 싫다” 요즘 Z세대 ‘알리바이 데이팅’ https://www.joongang.co.kr/article/25485294",
       "keyword": "Z세대",
-      "score": 2
-    },
-    {
-      "title": "결혼식 날 매장 문 닫아달라는 MZ 직원…\"복지라고 생각\" 정지선 황당",
-      "url": "https://www.mt.co.kr/entertainment/2026/12/12/2026121217124439407",
-      "source": "www.mt.co.kr",
-      "date": "2026-12-12",
-      "description": "정지선 셰프가 MZ세대 직원에게 당혹스러운 요구를 받은 적이 있다고 밝혔다. 지난 11일 유튜브 채널 '스튜디오슬램'에는 '흑백요리사×저스트 메이크업 최초 합작쇼'라는 제목의 영상이 공개됐다. 영상에는 정지선 셰프가...",
-      "keyword": "MZ세대",
-      "score": 2
-    },
-    {
-      "title": "“오늘도 ‘퇴사’하러 갑니다”…옷 훌훌 벗은 MZ들 푹 빠진 이곳",
-      "url": "https://www.joongang.co.kr/article/25486929",
-      "source": "www.joongang.co.kr",
-      "date": "2026-12-12",
-      "description": "웰니스 공간이 된 목욕탕&사우나 요즘 2030세대를 중심으로 ‘목욕탕&사우나’가 감각적인 웰니스와 취향을 위한 문화 공간으로 급부상하고 있다. 기성 세대가 결혼식·돌잔치에서 받은 수건을 쓰고, 이사할 때 달려 있던...",
-      "keyword": "MZ세대",
-      "score": 2
-    },
-    {
-      "title": "때 빼고 광내고 지지고…사우나 순례하는 MZ들",
-      "url": "https://www.joongang.co.kr/article/25486887",
-      "source": "www.joongang.co.kr",
-      "date": "2026-12-12",
-      "description": "━ 웰니스 공간이 된 목욕탕&사우나 요즘 2030세대를 중심으로 ‘목욕탕&사우나’가 감각적인 웰니스와 취향을 위한 문화 공간으로 급부상하고 있다. 기성 세대가 결혼식·돌잔치에서 받은 수건을 쓰고, 이사할 때 달려...",
-      "keyword": "MZ세대",
       "score": 2
     },
     {
@@ -396,6 +387,15 @@
       "description": "김 소장은 \"트렌드는 나이가 어리다고 주도하는 것이 아니라 소비력과 경제력을 쥔 집단이 만든다\"며... 또한 \"50대부터 60대 중반을 뜻하는 '영 시니어'는 자산과 소비력을 갖춘 핵심 시장인데도 국내에선 여전히 이들을...",
       "keyword": "소비력",
       "score": 2
+    },
+    {
+      "title": "때 빼고 광내고 지지고…사우나 순례하는 MZ들",
+      "url": "https://www.joongang.co.kr/article/25486887",
+      "source": "www.joongang.co.kr",
+      "date": "2026-12-12",
+      "description": "지난 마켓 이후 형성된 목욕 덕후 478명(일명 ‘땀견쟁이’)의 사전 추천 및 투표를 통해 선정된 분야별 우승 브랜드 20곳, ‘고독한사우너’가 직접 발굴한 10개 브랜드, 땀견쟁이들의 추천을 받아 로얄앤코가 초청한...",
+      "keyword": "덕후",
+      "score": 1
     }
   ]
 }
